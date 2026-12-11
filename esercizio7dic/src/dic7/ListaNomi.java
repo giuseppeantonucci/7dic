@@ -1,4 +1,4 @@
-package esercizio7dic;
+package dic7;
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -23,7 +23,7 @@ public class ListaNomi {
             nome = input.nextLine();
 
         }
-
+ input.close();
     }
 
     public void stampaLista() {
@@ -33,9 +33,9 @@ public class ListaNomi {
         for (String nome : nomi) {
 
             System.out.println(nome);
-
+           
         }
 
     }
-
+   
 }

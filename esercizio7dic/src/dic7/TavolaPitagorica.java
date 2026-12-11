@@ -1,4 +1,4 @@
-package esercizio7dic;
+package dic7;
 
 public class TavolaPitagorica {
 
